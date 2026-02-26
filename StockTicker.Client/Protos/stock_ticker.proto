@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+option csharp_namespace = "StockTicker.Api";
+
+package stockticker;
+
+// The stock ticker service definition.
+service StockTickerService {
+  // Subscribes to real-time stock price updates
+  rpc SubscribeToStockUpdates (StockSubscriptionRequest) returns (stream StockUpdate);
+}
+
+// Request message for subscribing to stock updates
+message StockSubscriptionRequest {
+  repeated string symbols = 1; // Stock symbols to subscribe to (empty = all stocks)
+}
+
+// Stock update message containing price information
+message StockUpdate {
+  string symbol = 1;
+  double price = 2;
+  double change = 3;
+  double change_percent = 4;
+  int64 timestamp = 5; // Unix timestamp in milliseconds
+  int32 volume = 6;
+}
+

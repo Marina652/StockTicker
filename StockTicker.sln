@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StockTicker.Domain", "StockTicker.Domain\StockTicker.Domain.csproj", "{B49DAFFF-2D71-409C-8757-DAF22760ED43}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StockTicker.Application", "StockTicker.Application\StockTicker.Application.csproj", "{5745161F-7F69-4AB1-9F73-BC8F0944D7DE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StockTicker.Infrastructure", "StockTicker.Infrastructure\StockTicker.Infrastructure.csproj", "{C8A930FF-A467-436B-8012-1C31B79D87EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StockTicker.Api", "StockTicker.Api\StockTicker.Api.csproj", "{99021B54-F154-40C5-96BB-2F2D78E6EA51}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StockTicker.Client", "StockTicker.Client\StockTicker.Client.csproj", "{D8478C38-A061-4A96-9BB8-DB4CD3DDBF19}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B49DAFFF-2D71-409C-8757-DAF22760ED43}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B49DAFFF-2D71-409C-8757-DAF22760ED43}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B49DAFFF-2D71-409C-8757-DAF22760ED43}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B49DAFFF-2D71-409C-8757-DAF22760ED43}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5745161F-7F69-4AB1-9F73-BC8F0944D7DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5745161F-7F69-4AB1-9F73-BC8F0944D7DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5745161F-7F69-4AB1-9F73-BC8F0944D7DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5745161F-7F69-4AB1-9F73-BC8F0944D7DE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C8A930FF-A467-436B-8012-1C31B79D87EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8A930FF-A467-436B-8012-1C31B79D87EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8A930FF-A467-436B-8012-1C31B79D87EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8A930FF-A467-436B-8012-1C31B79D87EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{99021B54-F154-40C5-96BB-2F2D78E6EA51}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99021B54-F154-40C5-96BB-2F2D78E6EA51}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99021B54-F154-40C5-96BB-2F2D78E6EA51}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99021B54-F154-40C5-96BB-2F2D78E6EA51}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D8478C38-A061-4A96-9BB8-DB4CD3DDBF19}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8478C38-A061-4A96-9BB8-DB4CD3DDBF19}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8478C38-A061-4A96-9BB8-DB4CD3DDBF19}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8478C38-A061-4A96-9BB8-DB4CD3DDBF19}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
